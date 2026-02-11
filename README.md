@@ -164,3 +164,4 @@ Jika ada pertanyaan atau masalah:
 ---
 
 **© 2025 Flora SMPN 2 Patuk - Katalog Edukasi Tanaman 🌿**
+# flora-kkn-uad-2026
